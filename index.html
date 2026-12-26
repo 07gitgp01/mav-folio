@@ -2,17 +2,17 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<title>Portfolio, ingénieur BTP et entrepreneur</title>
+<title>DIO-YA GROUPE SARL, ingénierie et expertise immobilière à Ouagadougou</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<!-- Maquette : à retirer le jour de la mise en ligne définitive. -->
+<!-- À retirer quand l'entreprise aura validé la page. -->
 <meta name="robots" content="noindex">
-<meta name="description" content="Ingénieur BTP et entrepreneur : activités, réalisations, parcours et contact.">
+<meta name="description" content="Cabinet d'ingénieurs à Ouagadougou : suivi de chantier, études, expertise immobilière agréée, routes, forages, environnement et conseil.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:title" content="Ingénieur BTP et entrepreneur">
-<meta property="og:description" content="Ses domaines d'activité, ses réalisations, ses entreprises et comment travailler avec lui.">
+<meta property="og:title" content="DIO-YA GROUPE SARL">
+<meta property="og:description" content="Cabinet d'ingénieurs à Ouagadougou : suivi de chantier, études, expertise immobilière agréée, routes, forages, environnement et conseil.">
 <meta property="og:url" content="https://07gitgp01.github.io/mav-folio/">
-<meta property="og:image" content="https://07gitgp01.github.io/mav-folio/images/partage.jpg">
+<meta property="og:image" content="https://07gitgp01.github.io/mav-folio/images/partage-dio-ya.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -24,47 +24,44 @@
 </head>
 <body>
 <header id="entete">
-  <a class="nom" href="#accueil" data-c="nom" data-aide="Prénom Nom"></a>
-  <nav aria-label="Navigation principale"><a href="#domaines">Domaines</a><a href="#realisations">Réalisations</a><a href="#presentation">Présentation</a><a class="bouton" href="#contact">Le contacter</a></nav>
+  <a class="nom" href="#accueil" data-c="nom"></a>
+  <nav aria-label="Navigation principale"><a href="#domaines">Domaines</a><a href="#expertise">Expertise</a><a href="#entreprise">Le cabinet</a><a class="bouton" href="#contact">Nous contacter</a></nav>
 </header>
 <main>
 <section id="accueil">
   <div class="diapos" id="diapos"></div>
   <div class="titre">
-    <h1 data-c="nom" data-aide="Prénom Nom"></h1>
-    <p class="metier" data-c="metier" data-aide="Métier"></p>
-    <p data-c="accroche" data-aide="Phrase d'accroche"></p>
-    <div class="actions"><a class="bouton" href="#domaines">Voir ses domaines</a><a class="bouton clair" href="#presentation">Qui est-il ?</a></div>
+    <h1><span data-c="nom"></span> <small data-c="forme"></small></h1>
+    <p class="metier" data-c="metier"></p>
+    <p data-c="accroche"></p>
+    <div class="actions"><a class="bouton" href="#contact">Demander une mission</a><a class="bouton clair" href="#domaines">Voir nos domaines</a></div>
   </div>
   <div class="commandes"><button type="button" id="prec" aria-label="Photo précédente">←</button><button type="button" id="suiv" aria-label="Photo suivante">→</button><button type="button" id="pause">Pause</button></div>
 </section>
-<dl class="chiffres" id="chiffres"></dl>
+<dl class="chiffres titres" id="titres"></dl>
 <section class="page" id="domaines">
-  <div class="tete"><h2>Domaines d'activité</h2><p>Le BTP est son métier. Choisissez un domaine pour voir ce qu'il y fait.</p></div>
-  <div class="onglets" id="onglets" role="tablist" aria-label="Domaines d'activité"></div>
+  <div class="tete"><h2>Nos domaines</h2><p>Bâtiment, immobilier, routes, eau, environnement et conseil : choisissez un domaine pour voir ce que nous faisons.</p></div>
+  <div class="onglets" id="onglets" role="tablist" aria-label="Nos domaines"></div>
   <div class="panneaux" id="panneaux"></div>
 </section>
-<section class="teinte" id="realisations"><div class="page">
-  <div class="tete"><h2>Réalisations</h2><div class="filtres" id="filtres" role="group" aria-label="Filtrer par domaine"></div></div>
+<section class="teinte" id="expertise"><div class="page">
+  <div class="tete"><h2>Quand faire évaluer un bien&nbsp;?</h2><p>Un expert immobilier agréé et assermenté établit la valeur de votre bien pour chacune de ces situations.</p></div>
+  <dl class="besoins" id="besoins"></dl></div></section>
+<section class="page" id="realisations">
+  <div class="tete"><h2>Nos réalisations</h2><div class="filtres" id="filtres" role="group" aria-label="Filtrer par domaine"></div></div>
   <ul class="grille" id="chantiers"></ul>
-  <button type="button" class="plus" id="plus" aria-expanded="false" aria-controls="chantiers"></button></div></section>
-<section class="page deux" id="presentation">
-  <div class="photo" id="portrait"></div>
-  <div><h2>Présentation</h2><p class="grand" data-c="presentation" data-aide="Qui il est, d'où il vient et comment il travaille, en quelques phrases."></p>
-  <ol class="etapes" id="etapes"></ol>
-  <dl class="fiche" id="profil"></dl></div>
+  <button type="button" class="plus" id="plus" aria-expanded="false" aria-controls="chantiers"></button></section>
+<section class="page deux" id="entreprise">
+  <div class="photo" id="photo-cabinet"></div>
+  <div><h2>Le cabinet</h2><p class="grand" data-c="presentation"></p><div class="dirigeant" id="dirigeant"></div></div>
 </section>
-<section class="page" id="entreprises">
-  <h2>Ses entreprises</h2>
-  <table><thead><tr><th>Entreprise</th><th>Domaine</th><th>Son rôle</th><th>Siège</th><th>Création</th></tr></thead><tbody id="societes"></tbody></table>
-  <p class="partenaires"><b>Partenaires et clients</b> <span id="partenaires"></span></p>
-</section>
+<section class="page" id="engagements"><h2>Nos engagements</h2><dl class="engagements" id="liste-engagements"></dl></section>
 <section class="teinte" id="contact"><div class="page deux">
-  <div><h2>Faire affaire avec lui</h2>
+  <div><h2>Demander une mission</h2>
   <form id="demande">
-    <fieldset id="sujets"><legend>Votre demande</legend></fieldset>
+    <fieldset id="sujets"><legend>Votre besoin</legend></fieldset>
     <div class="paire"><p><label for="d-nom">Votre nom</label><input id="d-nom" name="nom" autocomplete="name" required></p>
-    <p><label for="d-lieu">Ville ou pays</label><input id="d-lieu" name="lieu"></p></div>
+    <p><label for="d-lieu">Structure ou ville</label><input id="d-lieu" name="lieu"></p></div>
     <label for="d-texte">Votre message</label><textarea id="d-texte" name="texte" rows="3" required aria-describedby="d-aide"></textarea>
     <p class="aide" id="d-aide"></p>
     <div class="envois" id="envois"></div>
@@ -73,14 +70,14 @@
   <div><h2>Contact</h2><dl class="fiche" id="coordonnees"></dl></div>
 </div></section>
 </main>
-<a class="flottant bouton" id="flottant" href="#contact">Lui écrire</a>
+<a class="flottant bouton" id="flottant" href="#contact">Nous écrire</a>
 <dialog id="fiche-projet" aria-labelledby="fp-titre">
   <div class="fp-photos" id="fp-photos" tabindex="0" aria-label="Photos du projet"></div>
   <div class="fp-texte"><p class="fp-domaine" id="fp-domaine"></p><h2 id="fp-titre"></h2><p id="fp-texte"></p><dl class="fiche" id="fp-details"></dl>
   <div class="fp-actions"><button type="button" id="fp-prec">← Précédent</button><button type="button" id="fp-suiv">Suivant →</button></div></div>
   <button type="button" class="fermer" id="fp-fermer" aria-label="Fermer">×</button>
 </dialog>
-<footer><b data-c="nom" data-aide="Prénom Nom"></b><p id="maquette">Maquette : les textes gris soulignés sont à compléter et les photos sont des exemples, pas ses chantiers.</p><p id="credits"></p></footer>
+<footer><b data-c="nom"></b><p data-c="mentions"></p><p id="illustration">Photos d'illustration : elles ne montrent pas les chantiers ni l'équipe du cabinet.</p><p id="credits"></p></footer>
 <script src="contenu.js"></script>
 <script src="site.js"></script>
 </body>
