@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Portfolio, ingénieur BTP et entrepreneur</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- Maquette : à retirer le jour de la mise en ligne définitive. -->
+<meta name="robots" content="noindex">
+<meta name="description" content="Ingénieur BTP et entrepreneur : activités, réalisations, parcours et contact.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..700&family=Montserrat:wght@700..800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="entete">
+  <a class="nom" href="#accueil" data-c="nom" data-aide="Prénom Nom"></a>
+  <nav aria-label="Navigation principale"><a href="#domaines">Domaines</a><a href="#realisations">Réalisations</a><a href="#presentation">Présentation</a><a class="bouton" href="#contact">Le contacter</a></nav>
+</header>
+<main>
+<section id="accueil">
+  <div class="diapos" id="diapos"></div>
+  <div class="titre">
+    <h1 data-c="nom" data-aide="Prénom Nom"></h1>
+    <p class="metier" data-c="metier" data-aide="Métier"></p>
+    <p data-c="accroche" data-aide="Phrase d'accroche"></p>
+    <div class="actions"><a class="bouton" href="#domaines">Voir ses domaines</a><a class="bouton clair" href="#presentation">Qui est-il ?</a></div>
+  </div>
+  <div class="commandes"><button type="button" id="prec" aria-label="Photo précédente">←</button><button type="button" id="suiv" aria-label="Photo suivante">→</button><button type="button" id="pause">Pause</button></div>
+</section>
+<dl class="chiffres" id="chiffres"></dl>
+<section class="page" id="domaines">
+  <div class="tete"><h2>Domaines d'activité</h2><p>Le BTP est son métier. Choisissez un domaine pour voir ce qu'il y fait.</p></div>
+  <div class="onglets" id="onglets" role="tablist" aria-label="Domaines d'activité"></div>
+  <div class="panneaux" id="panneaux"></div>
+</section>
+<section class="teinte" id="realisations"><div class="page">
+  <div class="tete"><h2>Réalisations</h2><p><button type="button" class="plus" id="plus" aria-expanded="false" aria-controls="chantiers"></button></p></div>
+  <ul class="grille" id="chantiers"></ul></div></section>
+<section class="page deux" id="presentation">
+  <div class="photo" id="portrait"></div>
+  <div><h2>Présentation</h2><p class="grand" data-c="presentation" data-aide="Qui il est, d'où il vient et comment il travaille, en quelques phrases."></p>
+  <ol class="etapes" id="etapes"></ol>
+  <dl class="fiche" id="profil"></dl></div>
+</section>
+<section class="page" id="entreprises">
+  <h2>Ses entreprises</h2>
+  <table><thead><tr><th>Entreprise</th><th>Domaine</th><th>Son rôle</th><th>Siège</th><th>Création</th></tr></thead><tbody id="societes"></tbody></table>
+  <p class="partenaires"><b>Partenaires et clients</b> <span id="partenaires"></span></p>
+</section>
+<section class="teinte" id="contact"><div class="page deux">
+  <div><h2>Faire affaire avec lui</h2><dl class="affaires" id="affaires"></dl></div>
+  <div><h2>Contact</h2><dl class="fiche" id="coordonnees"></dl></div>
+</div></section>
+</main>
+<footer><b data-c="nom" data-aide="Prénom Nom"></b><p id="maquette">Maquette : les textes gris soulignés sont à compléter et les photos sont des exemples, pas ses chantiers.</p><p id="credits"></p></footer>
+<script src="contenu.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
