@@ -7,6 +7,15 @@
 <!-- Maquette : à retirer le jour de la mise en ligne définitive. -->
 <meta name="robots" content="noindex">
 <meta name="description" content="Ingénieur BTP et entrepreneur : activités, réalisations, parcours et contact.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Ingénieur BTP et entrepreneur">
+<meta property="og:description" content="Ses domaines d'activité, ses réalisations, ses entreprises et comment travailler avec lui.">
+<meta property="og:url" content="https://07gitgp01.github.io/mav-folio/">
+<meta property="og:image" content="https://07gitgp01.github.io/mav-folio/images/partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..700&family=Montserrat:wght@700..800&display=swap">
@@ -36,8 +45,9 @@
   <div class="panneaux" id="panneaux"></div>
 </section>
 <section class="teinte" id="realisations"><div class="page">
-  <div class="tete"><h2>Réalisations</h2><p><button type="button" class="plus" id="plus" aria-expanded="false" aria-controls="chantiers"></button></p></div>
-  <ul class="grille" id="chantiers"></ul></div></section>
+  <div class="tete"><h2>Réalisations</h2><div class="filtres" id="filtres" role="group" aria-label="Filtrer par domaine"></div></div>
+  <ul class="grille" id="chantiers"></ul>
+  <button type="button" class="plus" id="plus" aria-expanded="false" aria-controls="chantiers"></button></div></section>
 <section class="page deux" id="presentation">
   <div class="photo" id="portrait"></div>
   <div><h2>Présentation</h2><p class="grand" data-c="presentation" data-aide="Qui il est, d'où il vient et comment il travaille, en quelques phrases."></p>
@@ -50,10 +60,26 @@
   <p class="partenaires"><b>Partenaires et clients</b> <span id="partenaires"></span></p>
 </section>
 <section class="teinte" id="contact"><div class="page deux">
-  <div><h2>Faire affaire avec lui</h2><dl class="affaires" id="affaires"></dl></div>
+  <div><h2>Faire affaire avec lui</h2>
+  <form id="demande">
+    <fieldset id="sujets"><legend>Votre demande</legend></fieldset>
+    <div class="paire"><p><label for="d-nom">Votre nom</label><input id="d-nom" name="nom" autocomplete="name" required></p>
+    <p><label for="d-lieu">Ville ou pays</label><input id="d-lieu" name="lieu"></p></div>
+    <label for="d-texte">Votre message</label><textarea id="d-texte" name="texte" rows="3" required aria-describedby="d-aide"></textarea>
+    <p class="aide" id="d-aide"></p>
+    <div class="envois" id="envois"></div>
+    <div class="apercu" id="apercu" role="status" hidden></div>
+  </form></div>
   <div><h2>Contact</h2><dl class="fiche" id="coordonnees"></dl></div>
 </div></section>
 </main>
+<a class="flottant bouton" id="flottant" href="#contact">Lui écrire</a>
+<dialog id="fiche-projet" aria-labelledby="fp-titre">
+  <div class="fp-photos" id="fp-photos" tabindex="0" aria-label="Photos du projet"></div>
+  <div class="fp-texte"><p class="fp-domaine" id="fp-domaine"></p><h2 id="fp-titre"></h2><p id="fp-texte"></p><dl class="fiche" id="fp-details"></dl>
+  <div class="fp-actions"><button type="button" id="fp-prec">← Précédent</button><button type="button" id="fp-suiv">Suivant →</button></div></div>
+  <button type="button" class="fermer" id="fp-fermer" aria-label="Fermer">×</button>
+</dialog>
 <footer><b data-c="nom" data-aide="Prénom Nom"></b><p id="maquette">Maquette : les textes gris soulignés sont à compléter et les photos sont des exemples, pas ses chantiers.</p><p id="credits"></p></footer>
 <script src="contenu.js"></script>
 <script src="site.js"></script>

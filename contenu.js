@@ -47,22 +47,24 @@ const CONTENU = {
   ],
   partenaires: [],
 
-  // Ce qu'on peut lui proposer (textes à valider).
+  // Demande guidée : le visiteur choisit un sujet, l'aide lui dit quoi écrire (textes à valider).
   affaires: [
-    { titre: "Confier un projet", texte: "Envoyez le lieu, le type de travaux, les plans s'ils existent et la date souhaitée." },
-    { titre: "Investir ou s'associer", texte: "Présentez le projet, le montant recherché et le rôle attendu de chacun." },
-    { titre: "Fournir ou sous-traiter", texte: "Envoyez votre catalogue ou vos références, vos prix et vos délais." },
-    { titre: "Acheter ou louer", texte: "Précisez le bien, le matériel ou la quantité, le lieu et la durée." },
+    { titre: "Confier un projet", aide: "Le lieu, le type de travaux et la date souhaitée." },
+    { titre: "Investir ou s'associer", aide: "Le projet, le montant recherché et le rôle de chacun." },
+    { titre: "Fournir ou sous-traiter", aide: "Vos produits ou références, vos prix et vos délais." },
+    { titre: "Acheter ou louer", aide: "Le bien ou le matériel, le lieu et la durée." },
   ],
 
-  // exemple: true affiche la mention "Photo d'exemple". La retirer avec ses vraies photos.
+  // Un clic sur une réalisation ouvre sa fiche. photos : la première sert d'image de carte.
+  // Le filtre se crée tout seul à partir des domaines écrits ici.
+  // exemple: true affiche la mention "photo d'exemple". La retirer avec ses vraies photos.
   realisations: [
-    { titre: "", domaine: "BTP", lieu: "", annee: "", client: "", photo: "images/facade.jpg", exemple: true },
-    { titre: "", domaine: "BTP", lieu: "", annee: "", client: "", photo: "images/fondation.jpg", exemple: true },
-    { titre: "", domaine: "BTP", lieu: "", annee: "", client: "", photo: "images/route.jpg", exemple: true },
-    { titre: "", domaine: "BTP", lieu: "", annee: "", client: "", photo: "images/pont.jpg", exemple: true },
-    { titre: "", domaine: "BTP", lieu: "", annee: "", client: "", photo: "images/dalle.jpg", exemple: true },
-    { titre: "", domaine: "BTP", lieu: "", annee: "", client: "", photo: "images/ferraillage-dalle.jpg", exemple: true },
+    { titre: "", domaine: "BTP", lieu: "", annee: "", client: "", role: "", duree: "", surface: "", texte: "", photos: ["images/facade.jpg", "images/coffrage.jpg"], exemple: true },
+    { titre: "", domaine: "BTP", lieu: "", annee: "", client: "", role: "", duree: "", surface: "", texte: "", photos: ["images/fondation.jpg", "images/dalle.jpg", "images/ferraillage-dalle.jpg"], exemple: true },
+    { titre: "", domaine: "BTP", lieu: "", annee: "", client: "", role: "", duree: "", surface: "", texte: "", photos: ["images/route.jpg", "images/pont.jpg"], exemple: true },
+    { titre: "", domaine: "Immobilier", lieu: "", annee: "", client: "", role: "", duree: "", surface: "", texte: "", photos: ["images/immobilier.jpg"], exemple: true },
+    { titre: "", domaine: "Agriculture", lieu: "", annee: "", client: "", role: "", duree: "", surface: "", texte: "", photos: ["images/agriculture.jpg"], exemple: true },
+    { titre: "", domaine: "Énergie solaire", lieu: "", annee: "", client: "", role: "", duree: "", surface: "", texte: "", photos: ["images/solaire.jpg"], exemple: true },
   ],
 
   parcours: [
@@ -72,6 +74,7 @@ const CONTENU = {
     { annee: "", titre: "", aide: "Autres activités" },
   ],
 
+  // Avec un numéro WhatsApp (indicatif compris) ou un e-mail, la demande guidée part directement.
   contact: { telephone: "", whatsapp: "", email: "", adresse: "", horaires: "", linkedin: "" },
 
   // Auteurs des photos d'exemple (licence CC BY 2.0, mention obligatoire). Retirer la ligne avec la photo.
